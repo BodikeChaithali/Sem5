@@ -1,0 +1,21 @@
+https://www.youtube.com/watch?v=jJgP1MIZU_4&list=PLp6ek2hDcoNB_YJCruBFjhF79f5ZHyBuz&index=73
+
+15-MDP -> 72 ) mod10lec71 to 77) mod10lec77
+
+16-rl -> 78) mod11lec76 to 85) mod11lec83
+
+18-deeprl -> 93) mod12lec91
+
+19-ethics -> 94) mod12lec92 to 97) mod12lec95
+
+98) Wrap Up of the Course
+
+
+So Final
+MDP+RL -> Playlist 72 to 85 -> 4hrs 30 Minutes total
+				in 1.5x - 3 hours
+
+DeepRL + Ethics -> Playlist 93 to 97 -> 1hr 40mins
+					in 1.5x 1hr 6mins
+
+Total 6hrs for this.
